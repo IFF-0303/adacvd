@@ -44,3 +44,4 @@ dependencies:
       - bitsandbytes
       - scikit-survival
       - modelscope
+      - openai
